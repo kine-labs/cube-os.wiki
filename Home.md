@@ -1,1 +1,1 @@
-Welcome to the cube-os wiki!
+Welcome to the Cube OS wiki!
